@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:instagram_clone_app/features/presentations/bloc/navigation_bloc.dart';
+import 'package:instagram_clone_app/features/presentations/bloc/bottom_nav/navigation_bloc.dart';
 
 class BottomNavPageView extends StatelessWidget {
   final PageController controller;

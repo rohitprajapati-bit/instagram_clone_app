@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:instagram_clone_app/features/presentations/bloc/navigation_bloc.dart';
+import 'package:instagram_clone_app/features/presentations/bloc/bottom_nav/navigation_bloc.dart';
 import 'package:instagram_clone_app/features/presentations/pages/bottom_nav/bottom_nav_bar.dart';
 import 'package:instagram_clone_app/features/presentations/pages/bottom_nav/bottom_nav_controller.dart';
 import 'package:instagram_clone_app/features/presentations/pages/bottom_nav/bottom_nav_page_view.dart';
